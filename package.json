@@ -1,0 +1,6 @@
+{
+  "dependencies": {
+    "chart.js": "^4.5.1",
+    "skia-canvas": "^3.0.8"
+  }
+}
